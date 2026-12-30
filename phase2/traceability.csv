@@ -1,0 +1,13 @@
+story_id,stakeholder,transcript_file,line
+US-01,customer,phase2/transcripts/customer.md,49
+US-02,customer,phase2/transcripts/customer.md,54
+US-03,customer,phase2/transcripts/customer.md,59
+US-04,council,phase2/transcripts/council.md,76
+US-04,council,phase2/transcripts/council.md,81
+US-05,council,phase2/transcripts/council.md,66
+US-06,customer,phase2/transcripts/customer.md,69
+US-06,customer,phase2/transcripts/customer.md,74
+US-07,contractor,phase2/transcripts/contractor.md,49
+US-07,contractor,phase2/transcripts/contractor.md,54
+US-07,contractor,phase2/transcripts/contractor.md,59
+US-08,contractor,phase2/transcripts/contractor.md,69
